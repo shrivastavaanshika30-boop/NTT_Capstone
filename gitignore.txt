@@ -1,0 +1,32 @@
+# ============================================================
+# .gitignore for the  capstone/  folder
+# Roll No. 2501730095 (K = 95)
+#
+# Put this file INSIDE capstone/ (capstone/.gitignore).
+# Rule: ignore everything, then allow only the files that the
+# assignment asks us to submit.
+# ============================================================
+
+# 1) Ignore everything in this folder
+*
+
+# 2) ...except the .gitignore itself
+!.gitignore
+
+# 3) Files that SHOULD be uploaded (required by the assignment)
+!CPU.hdl
+!Memory.hdl
+!Computer.hdl
+!assembler.py
+!Box.asm
+!Box.hack
+
+# ------------------------------------------------------------
+# Files that will NOT be uploaded (ignored by the "*" rule above):
+#   Add.asm, Add.hack, Max.asm, Max.hack, Rect.asm, Rect.hack
+#   Pong.asm, Pong.hack          (test programs, not required)
+#   dup.asm, dup.hack            (duplicate-label test file)
+#   *.pdf, *.png                 (report and screenshots go to ZOSIMA)
+#   __pycache__/, *.pyc          (Python cache)
+#   .vscode/, .DS_Store, Thumbs.db
+# ------------------------------------------------------------
