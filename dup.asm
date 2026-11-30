@@ -1,6 +1,0 @@
-(LOOP)
-@1
-D=A
-(LOOP)
-@LOOP
-0;JMP
