@@ -1,7 +1,7 @@
 // Box.asm  -  Roll No. 2501730095, K = 95
 // Start address = 16384 + 32*95 = 19424  (row 95)
 // Height = 20 rows, Width = 16 * ((95 mod 4) + 1) = 64 pixels = 4 words
-// Key pressed -> black box, key released -> box disappears
+// Key pressed -> black box, key released -> box disappears 
 
 (MAIN_LOOP)
     @KBD
